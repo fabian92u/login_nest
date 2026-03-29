@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuperar acceso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="single-shell">
+    <section class="single-card wide">
+      <a class="back-link" href="index.html">Volver al login</a>
+
+
+      <form class="auth-form" data-message="Te enviamos un enlace de recuperacion a tu correo.">
+        <h2>Recuperar acceso</h2>
+        <p>Ingresa tu correo electronico para recibir instrucciones de recuperacion.</p>
+        <label for="recovery-email">Correo electronico</label>
+        <input id="recovery-email" name="email" type="email" placeholder="correo@ejemplo.com" required>
+
+        <button class="primary-button" type="submit">Enviar instrucciones</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
